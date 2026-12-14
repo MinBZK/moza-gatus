@@ -34,17 +34,6 @@ endpoints:
       description: "healthcheck failed - https://docs.mijnoverheidzakelijk.nl"
       send-on-resolved: true
       minimum-reminder-interval: "15m"
-- name: mijnoverheid moza
-  group: mijnoverheidzakelijk.nl
-  url: https://moza.mijnoverheidzakelijk.nl
-  interval: 5m
-  conditions:
-    - "[STATUS] == 200"
-  alerts:
-    - type: mattermost
-      description: "healthcheck failed - https://moza.mijnoverheidzakelijk.nl"
-      send-on-resolved: true
-      minimum-reminder-interval: "15m"
 - name: cert-warning
   group: mijnoverheidzakelijk.nl
   url: https://www.mijnoverheidzakelijk.nl
